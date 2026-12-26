@@ -45,7 +45,62 @@ Program selesai.
 
 ![Flowchart konverter suhu](flowchart-konverter-suhu.jpg)
 
+## Pseudocode
+
+```text
+Program KonverterSuhu
+kamus
+    ulang: string
+    valid: boolean
+    pilihan: integer
+    celcius, hasil: float
+algoritma
+    ulang = "y"
+
+    while ulang == "y" or ulang == "Y" do
+        valid = false
+
+        while not valid do
+            output("CONVERTER SUHU by UlRich")
+            output("1. Celcius ke Fahrenheit")
+            output("2. Celcius ke Kelvin")
+            output("3. Celcius ke Reamur")
+            output("Pilih konversi (1-3): ")
+            input(pilihan)
+            if input berupa angka and pilihan >= 1 and pilihan <= 3 then
+                valid = true
+            else
+                output("[Error] Pilihan tidak valid! Masukkan angka 1, 2, atau 3.")
+            endif
+        endwhile
+
+        output("Masukkan suhu dalam Celcius: ")
+        input(celcius)
+        while input bukan angka or celcius < -273.15 do
+            output("[Error] Input harus angka >= -273.15! Masukkan ulang: ")
+            input(celcius)
+        endwhile
+
+        if pilihan == 1 then
+            hasil = (celcius * 9 / 5) + 32
+            output(celcius, " C = ", hasil, " Fahrenheit")
+        else if pilihan == 2 then
+            hasil = celcius + 273.15
+            output(celcius, " C = ", hasil, " Kelvin")
+        else
+            hasil = celcius * 4 / 5
+            output(celcius, " C = ", hasil, " Reamur")
+        endif
+
+        output("Hitung lagi? (y/n): ")
+        input(ulang)
+    endwhile
+
+    output("Program selesai.")
+endprogram
+```
+
 ## Anggota kelompok
 
 - Ulrich Azarel (110022600074)
-- Naqya
+- Naqya (NIM)
