@@ -103,4 +103,4 @@ endprogram
 ## Anggota kelompok
 
 - Ulrich Azarel (110022600074)
-- Naqya (NIM)
+- Naqya Khalisa (110022600005)
